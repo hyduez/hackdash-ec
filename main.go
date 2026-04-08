@@ -1,5 +1,7 @@
 package main
 
+import "github.com/hyduez/hackdash-ec/internal"
+
 func main() {
-	println("hello world")
+	internal.App()
 }
