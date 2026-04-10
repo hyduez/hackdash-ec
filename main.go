@@ -1,7 +1,13 @@
 package main
 
-import "github.com/hyduez/hackdash-ec/internal"
+import (
+	"fmt"
+	"os"
+)
 
 func main() {
-	internal.App()
+	if err := rootCmd.Execute(); err != nil {
+		fmt.Println(err)
+		os.Exit(1)
+	}
 }
