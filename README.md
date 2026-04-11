@@ -52,6 +52,8 @@ Add a DNS Record on your domain, pointing to your server's IPv4 without proxied 
 ### How do I Understand How BubbleTea Works?
 BubbleaTea follows the Elm Architecture, which is a few words: you renderize something, then you receive a msg (update) and you follow the loop. You can create your own msgs and logic.
 
+primary functions on this frameworks are: `View()`, `Update()` and `Init()`. a model is the state (variables) that your app can storage. it's a good practice to store your styles on your model, in that way you can reutilize them on any place of your code.
+
 ### Libraries Used
 - [BubbleTea](https://github.com/charmbracelet/bubbletea) -> framework to make TUIs, [examples](https://github.com/charmbracelet/bubbletea/tree/main/examples#readme)
 - [Bubbles](https://github.com/charmbracelet/bubbles) -> UI library for bubbletea, [examples](https://github.com/charmbracelet/bubbles/tree/main#readme)
