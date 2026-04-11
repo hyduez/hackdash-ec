@@ -16,9 +16,9 @@
 - [Building the Project](#building-the-project)
 - [Publish a Release](#publish-a-release)
 - [Documentation](#documentation)
-  - [How to Connect to my SSH server]()
-  - [How to Deploy my SSH server on my VPS/Server](#how-to-deploy-my-ssh-server-on-my-vpsserver)
-  - [How do I Understand How BubbleTea Works?](#how-do-i-understand-how-bubbletea-works)
+  - How to Connect to my SSH server
+  - How to Deploy my SSH server on my VPS/Server
+  - How do I Understand How BubbleTea Works?
   - [Libraries Used](#libraries-used)
 
 ###### Starter Kit to make TUIs using BubbleTea Framework and Go as programming language. Don't be afraid of exploring every file or breaking things, it's the only way we can learn.
