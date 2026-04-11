@@ -1,6 +1,14 @@
 > [!IMPORTANT]
 > This a proof-of-concept I made for the 2nd interview of [manifesto.hackclub.com](https://manifesto.hackclub.com), not a real project on long term support expected.
 
+- [How to Use](#how-to-use)
+- [Building the Project](#building-the-project)
+- [Documentation](#documentation)
+  - [How to Connect to my SSH server]()
+  - [How to Deploy my SSH server on my VPS/Server](#how-to-deploy-my-ssh-server-on-my-vpsserver)
+  - [How do I Understand How BubbleTea Works?](#how-do-i-understand-how-bubbletea-works)
+  - [Libraries Used](#libraries-used)
+
 ![](/assets/image.png)
 
 ###### Starter Kit to make TUIs using BubbleTea Framework and Go as programming language. Don't be afraid of exploring every file or breaking things, it's the only way we can learn.
@@ -30,7 +38,7 @@ $ go build -o hackdash-ec # required to build the cli
 ## Documentation
 
 ### How to Connect to my SSH server
-When you execute `hackdash-ec serve`, without -p flag, your default port is [::1]:2020. Execute this command from another session: `ssh localhost -p 2020` and you will log in. 
+When you execute `hackdash-ec serve`, without -p flag, your default port is [::1]:2020. Execute this command from another session: `ssh localhost -p 2020` (localhost/127.0.0.1 to access your loopback ip or if you use another machine on your network, its LAN ipv4) and you will log in. 
 
 ### How to Deploy my SSH server on my VPS/Server
 You will need first a public IPv4, almost any server provider gives it free, even Oclare Free Tier. Otherwise, you can use a IPv6 (more common avaliable on latam for free to home networks) but you will need knowledge on how to deploy it.
