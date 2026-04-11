@@ -1,15 +1,25 @@
 > [!IMPORTANT]
 > This a proof-of-concept I made for the 2nd interview of [manifesto.hackclub.com](https://manifesto.hackclub.com), not a real project on long term support expected.
 
+<div align="center">
+  <h1>
+    Hackdash
+  </h1>
+  Build your own TUI Monitor and Represent your Country!
+</div>
+
+<br />
+
+![](/assets/image.png)
+
 - [How to Use](#how-to-use)
 - [Building the Project](#building-the-project)
+- [Publish a Release](#publish-a-release)
 - [Documentation](#documentation)
   - [How to Connect to my SSH server]()
   - [How to Deploy my SSH server on my VPS/Server](#how-to-deploy-my-ssh-server-on-my-vpsserver)
   - [How do I Understand How BubbleTea Works?](#how-do-i-understand-how-bubbletea-works)
   - [Libraries Used](#libraries-used)
-
-![](/assets/image.png)
 
 ###### Starter Kit to make TUIs using BubbleTea Framework and Go as programming language. Don't be afraid of exploring every file or breaking things, it's the only way we can learn.
 
@@ -34,6 +44,9 @@ Use "hackdash-ec [command] --help" for more information about a command.
 $ go mod tidy # installing libraries
 $ go build -o hackdash-ec # required to build the cli
 ```
+
+## Publish a Release
+Just create a tag on your repository that match the v* regex (i.e. `v1.0.0`), a github's action will be executed and compile your code. you can see more on the `.go=oreleaser.yaml` file.
 
 ## Documentation
 
