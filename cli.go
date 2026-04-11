@@ -13,7 +13,7 @@ var (
 var rootCmd = &cobra.Command{
 	Use:   "hackdash-ec",
 	Short: "TUI Monitor to see What's going on Ecuador!",
-	Long:  "hackdash-ec is a barebones implementation of what could be a TUI starter kit to Paulo's YSWS take-home project",
+	Long:  "hackdash-ec is a barebones implementation of what could be a TUI starter kit to Paulo's YSWS take-home project.",
 	Run:   runHackdash,
 }
 
