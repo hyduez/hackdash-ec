@@ -1,13 +1,15 @@
 package main
 
 import (
-	"fmt"
 	"os"
+
+	"github.com/gologme/log"
 )
 
 func main() {
+	log.EnableLevelsByNumber(4)
 	if err := rootCmd.Execute(); err != nil {
-		fmt.Println(err)
+		log.Error("CLI crashed", "error", err)
 		os.Exit(1)
 	}
 }

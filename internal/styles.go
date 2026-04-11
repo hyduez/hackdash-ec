@@ -3,11 +3,7 @@ package internal
 import "charm.land/lipgloss/v2"
 
 type styles struct {
-	doc         lipgloss.Style
-	inactiveTab lipgloss.Style
-	activeTab   lipgloss.Style
-	tabFiller   lipgloss.Style
-	window      lipgloss.Style
+	doc, inactiveTab, activeTab, tabFiller, window lipgloss.Style
 }
 
 func initialStyles() *styles {
