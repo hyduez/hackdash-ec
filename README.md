@@ -1,5 +1,7 @@
 > [!IMPORTANT]
-> This a proof-of-concept I made for the 2nd interview of [manifesto.hackclub.com](https://manifesto.hackclub.com), not a real project on long term support expected.
+> This a proof-of-concept I made for the 2nd interview of [manifesto.hackclub.com](https://manifesto.hackclub.com), not a real project on long term support expected. 
+
+!!**Test it now with ssh hackdash.dousec.org**!! Avaliable just for a month, enough to be reviewed by hc staff :)
 
 <div align="center">
   <h1>
