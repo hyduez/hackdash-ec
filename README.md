@@ -43,6 +43,8 @@ Use "hackdash-ec [command] --help" for more information about a command.
 ```shell
 $ go mod tidy # installing libraries
 $ go build -o hackdash-ec # required to build the cli
+$ ./hackdash-ec # run the bubbletea standalone
+$ ./hackdash-ec serve # deploy ssh server with wish
 ```
 
 ## Publish a Release
